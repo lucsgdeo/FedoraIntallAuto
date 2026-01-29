@@ -30,7 +30,7 @@ sudo dnf install code -y
 # Install ZSH
 echo -e "\e[1;32m Install Flatpaks \e[0m"
 echo " "
-sudo dnf install zsh
+sudo dnf install zsh -y
 
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 echo "----------------------------------------------------------------------------------------------"
